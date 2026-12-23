@@ -64,8 +64,8 @@ User question  →  Retrieve top-6 relevant chunks  →  Qwen2.5-72B-Instruct  �
 ### Setup
 
 ```bash
-git clone <your-repo-url>
-cd youtube-rag-chatbot
+git clone https://github.com/Parth2632/YouTube_ChatBot.git
+cd YouTube_ChatBot
 pip install -r requirements.txt
 ```
 
@@ -78,7 +78,7 @@ HF_TOKEN=your_huggingface_token_here
 ### Run
 
 ```bash
-streamlit run app.py
+streamlit run frontend_yt.py
 ```
 
 Paste a YouTube URL into the sidebar, hit **Process Video**, and start asking questions.
@@ -87,7 +87,8 @@ Paste a YouTube URL into the sidebar, hit **Process Video**, and start asking qu
 
 ```
 .
-├── app.py                  # Application entry point (UI + RAG pipeline)
+├── frontend_yt.py          # Application entry point (UI + RAG pipeline)
+├── youtube_chatbot.py      # Minimal command-line version of the pipeline
 ├── requirements.txt
 ├── .streamlit/
 │   └── config.toml         # Native dark theme configuration
